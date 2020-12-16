@@ -1,5 +1,3 @@
-No pudimos completar la implementación del algoritmo KNN con Rtree, debido a que los resultados que daba transformar los encodings a boundings no eran como los esperados. Por esta razón solo mostramos los tiempos que demora procesar las imagenes en un algoritmo de KNN-Secuencial.
-
 # Análisis de tiempos
 | Img qnt   | KNN-RTree | KNN-Secuencial |
 |-----------|-----------|----------------|
@@ -11,3 +9,6 @@ No pudimos completar la implementación del algoritmo KNN con Rtree, debido a qu
 | N = 3200  |           |    0.2948996   |
 | N = 6400  |           |    0.5697992   |
 | N = 12800 |           |    1.0995984   |
+
+# Conclusiones
+No pudimos completar la implementación del algoritmo KNN con Rtree, debido a que los resultados que daba transformar los encodings a boundings no eran como los esperados. Por esta razón solo mostramos los tiempos que demora procesar las imagenes en un algoritmo de KNN-Secuencial.
