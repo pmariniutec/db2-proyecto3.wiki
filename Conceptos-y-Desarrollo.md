@@ -4,7 +4,7 @@ Utilizamos la librería [RTree](https://github.com/Toblerity/rtree) de python pa
 # Algoritmo de busqueda KNN
 
 ## KNN-Secuencial
-Implementamos la búsqueda KNN utilizando una cola de prioridad para mejorar el performance.
+Implementamos la búsqueda KNN utilizando una cola de prioridad para mejorar el performance. Para las comparaciones utilizamos la distancia euclideana entre los vectores característicos.
 
 ## KNN-Rtree
 Utilizamos la función de la librería de RTree para la búsqueda.
